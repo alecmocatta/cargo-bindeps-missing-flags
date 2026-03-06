@@ -1,0 +1,7 @@
+[package]
+name = "consumer"
+version = "0.1.0"
+edition = "2024"
+
+[build-dependencies]
+producer = { path = "producer", artifact = "bin:producer", target = "x86_64-unknown-linux-musl" }
